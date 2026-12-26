@@ -1,0 +1,87 @@
+/* Extra styles for dashboard/analytics/settings */
+
+.system-status-grid { display: flex; flex-direction: column; }
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.status-row:last-child { border-bottom: none; padding-bottom: 0; }
+.status-row:first-child { padding-top: 0; }
+.status-row-left { display: flex; align-items: center; gap: 12px; }
+.status-row-label { color: #dbe4f3; font-weight: 500; }
+.status-row-value { color: var(--text-muted); text-align: right; }
+
+/* Daily bar chart */
+.daily-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 220px;
+  padding-top: 20px;
+  overflow-x: auto;
+}
+.daily-col {
+  flex: 1;
+  min-width: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+.daily-bar-wrap {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.daily-bar {
+  width: 100%;
+  max-width: 32px;
+  background: linear-gradient(180deg, #8f7aff 0%, #5f8fff 100%);
+  border-radius: 6px 6px 2px 2px;
+  min-height: 4px;
+  transition: height 0.3s ease;
+}
+.daily-label {
+  margin-top: 10px;
+  font-size: 10px;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+/* Security list */
+.security-list > div:last-child { border-bottom: none !important; padding-bottom: 0 !important; }
+
+.modal-wide { max-width: 720px; }
+
+/* Small helpers */
+.badge-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Landing nav brand fix */
+.landing-nav .brand-name {
+  font-family: 'Space Grotesk', 'DM Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.landing-nav .brand { display: flex; align-items: center; gap: 10px; }
+
+@media (max-width: 700px) {
+  .daily-chart { gap: 5px; }
+  .daily-label { font-size: 9px; }
+}
